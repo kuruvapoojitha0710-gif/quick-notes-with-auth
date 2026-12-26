@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick Notes</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="auth-wrap">
+  <section id="auth-panel" class="panel">
+    <h1>Quick Notes</h1><p class="muted">Your personal space for quick thoughts.</p>
+    <div class="tabs"><button id="login-tab" class="active" type="button">Login</button><button id="signup-tab" type="button">Sign Up</button></div>
+    <form id="auth-form">
+      <label for="username">Username</label><input id="username" autocomplete="username" minlength="3" maxlength="30" required>
+      <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" minlength="8" required>
+      <button id="auth-submit" type="submit">Login</button><p id="auth-message" role="status"></p>
+    </form>
+  </section>
+  <section id="notes-panel" hidden>
+    <header class="topbar"><div><h1>Quick Notes</h1><p class="muted">Welcome, <strong id="who"></strong></p></div><button id="logout" class="secondary" type="button">Logout</button></header>
+    <form id="note-form" novalidate>
+      <label for="note-text">New note</label><textarea id="note-text" rows="3" maxlength="1000" placeholder="Write something..."></textarea>
+      <button type="submit" id="save">Save</button><p id="message" role="status"></p>
+    </form>
+    <h2>My saved notes</h2><p id="empty" class="muted">No notes yet.</p><ul id="notes"></ul>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
