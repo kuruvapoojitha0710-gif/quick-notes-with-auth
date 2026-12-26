@@ -53,11 +53,9 @@ python check_notes.py --after-restart
 ```
 The checker makes requests without signing in, so its test notes are stored separately in the guest namespace. The browser UI uses the signed-in user's own note list.
 
-## Screenshot
-Run the app, create a test account, add a few sample notes, and save a browser screenshot as `screenshot.png` in this folder. Add it here:
-```markdown
-![Quick Notes application](screenshot.png)
-```
+## Application Screenshot
+
+![Quick Notes Dashboard](screenshots/app-dashboard.png)
 
 ## GitHub submission
 Create a public GitHub repository and upload the project files, including `README.md` and your screenshot. Do not upload `.venv/`, `__pycache__/`, or `notes.db` if it contains personal information. The database is created automatically on first run.
